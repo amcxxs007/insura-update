@@ -1,0 +1,28 @@
+name: Publish APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify APK
+        run: |
+          curl -L --fail --retry 3 -o InsuraWhereAmI-max.apk https://aka.doubaocdn.com/s/EvsXMY3yXc
+          echo "78290BDBFC7CA96BB8F401F48A494314302EAD23C4D679140C2A3D75AC79A552  InsuraWhereAmI-max.apk" | sha256sum -c -
+      - name: Publish 1.6 release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.6
+          name: 因苏拉·我在哪 1.6
+          files: InsuraWhereAmI-max.apk
+          fail_on_unmatched_files: true
+          body: |
+            因苏拉·我在哪 1.6 APK
+
+            SHA-256: 78290BDBFC7CA96BB8F401F48A494314302EAD23C4D679140C2A3D75AC79A552
