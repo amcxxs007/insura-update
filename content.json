@@ -2,5 +2,18 @@
   "sha256": "9855345540c4dfa26e31b1147a828c9f61be9fbc9ed936e72b080d3bf6d145a0",
   "version": "2.65",
   "zipUrl": "https://github.com/amcxxs007/insura-update/releases/download/v1.44/content-pack-2.65.zip",
-  "bytes": 69536946
+  "bytes": 69536946,
+  "htmlSha256": "a0abe8a7f5fcd2db2d138e22022fd29def90d250713d20ad6ccf284256e9b3a6",
+  "htmlBytes": 95458054,
+  "patches": [
+    {
+      "from": "2.64",
+      "baseSha256": "6616d276be0a20f82a5bb92e00328399a0a4b56c89cafd87e38bf688890576a3",
+      "resultSha256": "a0abe8a7f5fcd2db2d138e22022fd29def90d250713d20ad6ccf284256e9b3a6",
+      "resultBytes": 95458054,
+      "patchUrl": "https://insura-story.top/patches/2.64-to-2.65.patch.gz",
+      "patchSha256": "68640727e4dff9da20c7736663766835bcdc4f76c14015ee7eae24ef149dd802",
+      "patchBytes": 506
+    }
+  ]
 }
