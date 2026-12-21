@@ -1,46 +1,55 @@
 {
-  "sha256": "8f19904176ad78733a4d9008674864ad6f2cb053f88334214dbfd44d18c8d395",
-  "version": "2.88",
-  "zipUrl": "https://github.com/amcxxs007/insura-update/releases/download/v1.65/content-pack-2.88.zip",
-  "bytes": 76088495,
-  "htmlSha256": "1ade6d74b5eb2f01378e7f87967eba4fa4dcd63045305218035f710bfae8a07a",
-  "htmlBytes": 104529553,
+  "sha256": "e08ae27b96482b83e743c8e354ba78cc9565c646ceaf5184def1125da82f65b9",
+  "version": "2.89",
+  "zipUrl": "https://github.com/amcxxs007/insura-update/releases/download/v1.66/content-pack-2.89.zip",
+  "bytes": 77527553,
+  "htmlSha256": "cf375019f03178885bcbcb6002e07b82df18e016a8ffa49292938e62f5032e50",
+  "htmlBytes": 106440122,
   "patches": [
+    {
+      "from": "2.88",
+      "baseSha256": "1ade6d74b5eb2f01378e7f87967eba4fa4dcd63045305218035f710bfae8a07a",
+      "resultSha256": "cf375019f03178885bcbcb6002e07b82df18e016a8ffa49292938e62f5032e50",
+      "resultBytes": 106440122,
+      "patchUrl": "https://insura-story.top/patches/2.88-to-2.89.patch.gz",
+      "patchSha256": "2a6016f9276625454982787c2be1dd430fb399cb6ab81b781bef698aa3817571",
+      "patchBytes": 1996150
+    },
     {
       "from": "2.87",
       "baseSha256": "d5b894b573f302764ded2d271d527b74225d55035201bfef8f3147d04b9e0b49",
-      "resultSha256": "1ade6d74b5eb2f01378e7f87967eba4fa4dcd63045305218035f710bfae8a07a",
-      "resultBytes": 104529553,
-      "patchUrl": "https://insura-story.top/patches/2.87-to-2.88.patch.gz",
-      "patchSha256": "2ab1f8669a6f6e63e9424b4e99b02281f3405aae40009e47d3d4544ea4d869b8",
-      "patchBytes": 1649
+      "resultSha256": "cf375019f03178885bcbcb6002e07b82df18e016a8ffa49292938e62f5032e50",
+      "resultBytes": 106440122,
+      "patchUrl": "https://insura-story.top/patches/2.87-to-2.89.patch.gz",
+      "patchSha256": "af37bdaf641ae151283fcb38edb9afa3f0d72af2d684d97201ca7c123872403d",
+      "patchBytes": 1997438
     },
     {
       "from": "2.86",
       "baseSha256": "9ad883f721839fa307e06cd5006a4bb21cd1d52296a051bd726a274917058276",
-      "resultSha256": "1ade6d74b5eb2f01378e7f87967eba4fa4dcd63045305218035f710bfae8a07a",
-      "resultBytes": 104529553,
-      "patchUrl": "https://insura-story.top/patches/2.86-to-2.88.patch.gz",
-      "patchSha256": "93a823f37f9b77b3988cbe07e7900fd666c063c0cf3f1546f097ccebe0eab934",
-      "patchBytes": 868252
+      "resultSha256": "cf375019f03178885bcbcb6002e07b82df18e016a8ffa49292938e62f5032e50",
+      "resultBytes": 106440122,
+      "patchUrl": "https://insura-story.top/patches/2.86-to-2.89.patch.gz",
+      "patchSha256": "c6810de9847c1abd0a0b9f5afe82df3d42e5d7e047986be0cfc3962fa88c26a3",
+      "patchBytes": 2864197
     },
     {
       "from": "2.85",
       "baseSha256": "11edf14fbb1e5910e11b20a902d5ef33f95440046e0f5eb6ee6098cb0b808e51",
-      "resultSha256": "1ade6d74b5eb2f01378e7f87967eba4fa4dcd63045305218035f710bfae8a07a",
-      "resultBytes": 104529553,
-      "patchUrl": "https://insura-story.top/patches/2.85-to-2.88.patch.gz",
-      "patchSha256": "bb286c06f605bb6cd3dc5146df49737ebd868b5a7be106912366ace9d3812182",
-      "patchBytes": 3976818
+      "resultSha256": "cf375019f03178885bcbcb6002e07b82df18e016a8ffa49292938e62f5032e50",
+      "resultBytes": 106440122,
+      "patchUrl": "https://insura-story.top/patches/2.85-to-2.89.patch.gz",
+      "patchSha256": "b90ada06ac25bc4752af382831d66ae7465d8667a0c6bdd7bbb6902828b66d97",
+      "patchBytes": 5972751
     },
     {
       "from": "2.84",
       "baseSha256": "493f0a8c4945492425043a763af1c026f8915853a7779893af6bfe222f3b555c",
-      "resultSha256": "1ade6d74b5eb2f01378e7f87967eba4fa4dcd63045305218035f710bfae8a07a",
-      "resultBytes": 104529553,
-      "patchUrl": "https://insura-story.top/patches/2.84-to-2.88.patch.gz",
-      "patchSha256": "1a8b59f43a78887e8800476b9706a84290437390b7dff293820bf5283825c65b",
-      "patchBytes": 4541430
+      "resultSha256": "cf375019f03178885bcbcb6002e07b82df18e016a8ffa49292938e62f5032e50",
+      "resultBytes": 106440122,
+      "patchUrl": "https://insura-story.top/patches/2.84-to-2.89.patch.gz",
+      "patchSha256": "b2987a0f93125578f5b1646e5c231cc8b2906cfb91c0c41d822015e494cbf55e",
+      "patchBytes": 5981202
     }
   ]
 }
