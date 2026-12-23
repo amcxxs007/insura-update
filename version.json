@@ -1,8 +1,8 @@
 {
-  "sha256": "bf561d11d764cd67457fbf1bb82de9a84a6f64058e658da9b7f9ea6d2bea8f4b",
-  "versionName": "1.59",
-  "apkUrl": "https://github.com/amcxxs007/insura-update/releases/download/v1.45/InsuraWhereAmI-1.59.apk",
-  "versionCode": 60,
-  "updated": "2026-12-19",
-  "bytes": 69218918
+  "sha256": "f130e9e52eebf9d49100da0e678871b0b9bbbf10aaf92602f30afb1eb968be70",
+  "versionName": "1.65",
+  "apkUrl": "https://github.com/amcxxs007/insura-update/releases/download/v1.94/InsuraWhereAmI-1.65.apk",
+  "versionCode": 66,
+  "updated": "2026-12-24",
+  "bytes": 80741038
 }
