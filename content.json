@@ -1,73 +1,82 @@
 {
-  "sha256": "7b44980d0a4bb96b6c3dd86c57825926199c91db9a458cebf91695ce08bf000a",
-  "version": "3.06",
-  "zipUrl": "https://github.com/amcxxs007/insura-update/releases/download/v1.83/content-pack-3.06.zip",
-  "bytes": 79931921,
-  "htmlSha256": "cc443734dd10dabd7412046fa95922eb94a88ef32523b33a2b06ab222c73fbe4",
-  "htmlBytes": 109820720,
+  "sha256": "e173f4c23d471a0becfed37b0881df82cac7af9b235c4736b81cb2849fd0b798",
+  "version": "3.07",
+  "zipUrl": "https://github.com/amcxxs007/insura-update/releases/download/v1.84/content-pack-3.07.zip",
+  "bytes": 79935882,
+  "htmlSha256": "16e3b0b4ad1edf11aed3fb7c8c2b1db63d9ac45a644c640dd440e20c4543b188",
+  "htmlBytes": 109831577,
   "patches": [
+    {
+      "from": "3.06",
+      "baseSha256": "cc443734dd10dabd7412046fa95922eb94a88ef32523b33a2b06ab222c73fbe4",
+      "resultSha256": "16e3b0b4ad1edf11aed3fb7c8c2b1db63d9ac45a644c640dd440e20c4543b188",
+      "resultBytes": 109831577,
+      "patchUrl": "https://insura-story.top/patches/3.06-to-3.07.patch.gz",
+      "patchSha256": "7cfe1508505814c01e7e4e11063b2644465f1f2d5fdd72748a4350c8e00c2187",
+      "patchBytes": 7084
+    },
     {
       "from": "3.05",
       "baseSha256": "e24092b0f9e4974c2b8285cacfe067f9a0f22dcca5b3bb056c1ac9f8dcb14129",
-      "resultSha256": "cc443734dd10dabd7412046fa95922eb94a88ef32523b33a2b06ab222c73fbe4",
-      "resultBytes": 109820720,
-      "patchUrl": "https://insura-story.top/patches/3.05-to-3.06.patch.gz",
-      "patchSha256": "d7d6da588ca88ea9ee5b32ec4205d412b21b117740211651e572e83f22039042",
-      "patchBytes": 1355
+      "resultSha256": "16e3b0b4ad1edf11aed3fb7c8c2b1db63d9ac45a644c640dd440e20c4543b188",
+      "resultBytes": 109831577,
+      "patchUrl": "https://insura-story.top/patches/3.05-to-3.07.patch.gz",
+      "patchSha256": "c85f5b72749b5031d8ff59bf6252755df4bf46061989da232e76dd810f545914",
+      "patchBytes": 7927
     },
     {
       "from": "3.04",
       "baseSha256": "9c996efca45621abc5cea1565f4fb44dce42d2fa6ded7f27c0482dad926b20c2",
-      "resultSha256": "cc443734dd10dabd7412046fa95922eb94a88ef32523b33a2b06ab222c73fbe4",
-      "resultBytes": 109820720,
-      "patchUrl": "https://insura-story.top/patches/3.04-to-3.06.patch.gz",
-      "patchSha256": "5f09df3e222a55c7c5720462e39720361557d59e698b094a0cb517122903032a",
-      "patchBytes": 1735
+      "resultSha256": "16e3b0b4ad1edf11aed3fb7c8c2b1db63d9ac45a644c640dd440e20c4543b188",
+      "resultBytes": 109831577,
+      "patchUrl": "https://insura-story.top/patches/3.04-to-3.07.patch.gz",
+      "patchSha256": "b0b6753161f595d21fc5bd3aa5126c8f5e44690931e3e9458e7a203e481e53c8",
+      "patchBytes": 8200
     },
     {
       "from": "3.03",
       "baseSha256": "9336a92f0c82da46ef9fb002e8dbf5f775a70313d8a03511e1d69025398a3d9b",
-      "resultSha256": "cc443734dd10dabd7412046fa95922eb94a88ef32523b33a2b06ab222c73fbe4",
-      "resultBytes": 109820720,
-      "patchUrl": "https://insura-story.top/patches/3.03-to-3.06.patch.gz",
-      "patchSha256": "3eef40e56775b50f64c699a9accd57c336286542e16e8c095a68622fe6c79c68",
-      "patchBytes": 9560
+      "resultSha256": "16e3b0b4ad1edf11aed3fb7c8c2b1db63d9ac45a644c640dd440e20c4543b188",
+      "resultBytes": 109831577,
+      "patchUrl": "https://insura-story.top/patches/3.03-to-3.07.patch.gz",
+      "patchSha256": "0bb1c34820fe6dbbdfed3f37746cd81dfc46edd30e88b9e0fee788ebb9355f60",
+      "patchBytes": 15068
     },
     {
       "from": "3.02",
       "baseSha256": "084f676a0d5837fbac5abafe2b9b15b655ab0d411934cadb90cc2b2e5d610e6a",
-      "resultSha256": "cc443734dd10dabd7412046fa95922eb94a88ef32523b33a2b06ab222c73fbe4",
-      "resultBytes": 109820720,
-      "patchUrl": "https://insura-story.top/patches/3.02-to-3.06.patch.gz",
-      "patchSha256": "cdc5e827447f98ef9be050b533e05f15195c5ffdd66251b3e157a3aa32fe202c",
-      "patchBytes": 11907
+      "resultSha256": "16e3b0b4ad1edf11aed3fb7c8c2b1db63d9ac45a644c640dd440e20c4543b188",
+      "resultBytes": 109831577,
+      "patchUrl": "https://insura-story.top/patches/3.02-to-3.07.patch.gz",
+      "patchSha256": "5bc1a7a8af8bd0a53d397bdad32f2931d1ec072eb8fea920477db63defe90459",
+      "patchBytes": 17335
     },
     {
       "from": "3.01",
       "baseSha256": "8ca28e16a13d1af21312d9cc0366d87faa71cfd9251ba9bbc850b775684cab59",
-      "resultSha256": "cc443734dd10dabd7412046fa95922eb94a88ef32523b33a2b06ab222c73fbe4",
-      "resultBytes": 109820720,
-      "patchUrl": "https://insura-story.top/patches/3.01-to-3.06.patch.gz",
-      "patchSha256": "ee48584cd993292c5ac52eff1369c80205306e4629cc2fbad6204645be008421",
-      "patchBytes": 20096
+      "resultSha256": "16e3b0b4ad1edf11aed3fb7c8c2b1db63d9ac45a644c640dd440e20c4543b188",
+      "resultBytes": 109831577,
+      "patchUrl": "https://insura-story.top/patches/3.01-to-3.07.patch.gz",
+      "patchSha256": "5dd5e1ee3b42ff7a5e57c2b0ddf96a8fd22afb02077a4d2498d7449225cd5524",
+      "patchBytes": 25534
     },
     {
       "from": "3.00",
       "baseSha256": "cd2741e91bcf3ca777d09659a6a93c5ddf8ce9b4f7151e488f0c0be8e70ddcb3",
-      "resultSha256": "cc443734dd10dabd7412046fa95922eb94a88ef32523b33a2b06ab222c73fbe4",
-      "resultBytes": 109820720,
-      "patchUrl": "https://insura-story.top/patches/3.00-to-3.06.patch.gz",
-      "patchSha256": "a957569b257788779d63b68ec45aef07974f5077d03e34fa11f010d4c0ed472e",
-      "patchBytes": 45012
+      "resultSha256": "16e3b0b4ad1edf11aed3fb7c8c2b1db63d9ac45a644c640dd440e20c4543b188",
+      "resultBytes": 109831577,
+      "patchUrl": "https://insura-story.top/patches/3.00-to-3.07.patch.gz",
+      "patchSha256": "d32b484c14188bb419eadd237b002998079d3685d937bbd51bcb44d8f3412419",
+      "patchBytes": 50858
     },
     {
       "from": "2.99",
       "baseSha256": "abcc2356a965f6571db89e0e8c0b6a43319829c57cec0685229e3205b9fe959c",
-      "resultSha256": "cc443734dd10dabd7412046fa95922eb94a88ef32523b33a2b06ab222c73fbe4",
-      "resultBytes": 109820720,
-      "patchUrl": "https://insura-story.top/patches/2.99-to-3.06.patch.gz",
-      "patchSha256": "cc0675fd1e8f9ef0f41becf2212e43832594ef76ceb4f26995f07565aa61c448",
-      "patchBytes": 2535220
+      "resultSha256": "16e3b0b4ad1edf11aed3fb7c8c2b1db63d9ac45a644c640dd440e20c4543b188",
+      "resultBytes": 109831577,
+      "patchUrl": "https://insura-story.top/patches/2.99-to-3.07.patch.gz",
+      "patchSha256": "f5e104837caba24d82045d61711ea13073a0ef8d5c8f0c4ca2f734884650d754",
+      "patchBytes": 2541528
     }
   ]
 }
