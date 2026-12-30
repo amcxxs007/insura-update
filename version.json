@@ -1,8 +1,9 @@
 {
   "sha256": "2d83c62ebf10cbca59d4a28426200069c623acaed7e2c533edf73abdb371d9d2",
   "versionName": "1.74",
-  "apkUrl": "https://github.com/amcxxs007/insura-update/releases/download/v2.17/InsuraWhereAmI-1.74.apk",
+  "apkUrl": "https://aka.doubaocdn.com/s/daiE7DIqgX",
   "versionCode": 75,
   "updated": "2026-12-30",
-  "bytes": 102494894
+  "bytes": 102494894,
+  "apkUrlFallback": "https://github.com/amcxxs007/insura-update/releases/download/v2.17/InsuraWhereAmI-1.74.apk"
 }
