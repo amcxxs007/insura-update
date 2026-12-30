@@ -1,7 +1,7 @@
 {
   "sha256": "3ae232d212c9c27256d355f6c0edc223cde3b59c3928a07129001addd30b6e58",
   "version": "3.47",
-  "zipUrl": "https://github.com/amcxxs007/insura-update/releases/download/v2.17/content-pack-3.47.zip",
+  "zipUrl": "https://aka.doubaocdn.com/s/MCbFPRzaUy",
   "bytes": 102981956,
   "htmlSha256": "c8fe7b9fdd2be26ec84e022906ed838f2a01fc31b645b99c34870cf5ca27b5f8",
   "htmlBytes": 140882002,
@@ -33,5 +33,6 @@
       "patchSha256": "aeae612f251d98f1259e3f19303620ef7e60d238e35918de5dcda005c96e2467",
       "patchBytes": 1008192
     }
-  ]
+  ],
+  "zipUrlFallback": "https://github.com/amcxxs007/insura-update/releases/download/v2.17/content-pack-3.47.zip"
 }
