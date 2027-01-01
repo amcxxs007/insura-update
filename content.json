@@ -1,20 +1,29 @@
 {
-  "sha256": "5d1941ac37ad1490e71cea9be1f86507bbc38671ba4f99260df93e672274bd28",
-  "version": "3.64",
-  "zipUrl": "https://aka.doubaocdn.com/s/uj4O5v0r9Z",
-  "zipUrlFallback": "https://aka.doubaocdn.com/s/uj4O5v0r9Z",
-  "bytes": 112022634,
-  "htmlSha256": "0e458078d1215928390c29b37b4e8d86da13f7cace768c64bd8ace05479c5209",
-  "htmlBytes": 152948507,
+  "sha256": "ddcbec2f551b9af1ac9b529c4381dcbf1159021689b75bdf35402d5647b20e5c",
+  "version": "3.67",
+  "zipUrl": "https://aka.doubaocdn.com/s/N6VhikzPLw",
+  "zipUrlFallback": "https://aka.doubaocdn.com/s/N6VhikzPLw",
+  "bytes": 112067672,
+  "htmlSha256": "2784506ee0801348efbad63be5b7c0293ff4e6636c8a8d80b2210f5123b532df",
+  "htmlBytes": 153022432,
   "patches": [
     {
-      "from": "3.63",
-      "baseSha256": "c65990d4764fadfa30a7eec284ef744ef2f113f8845fc9724a358e5b219f0bb9",
-      "resultSha256": "0e458078d1215928390c29b37b4e8d86da13f7cace768c64bd8ace05479c5209",
-      "resultBytes": 152948507,
-      "patchUrl": "https://insura-story.top/patches/3.63-to-3.64.patch.gz",
-      "patchSha256": "9c4c67b03b5dde56685bf7975f39b2df341e39628ffbe0e4904ad9707ed54bdc",
-      "patchBytes": 827
+      "from": "3.65",
+      "baseSha256": "895bf302f111a895d175b1470e8d1898c1ec28f313e3022e2926baa48bc86040",
+      "resultSha256": "2784506ee0801348efbad63be5b7c0293ff4e6636c8a8d80b2210f5123b532df",
+      "resultBytes": 153022432,
+      "patchUrl": "https://insura-story.top/patches/3.65-to-3.67.patch.gz",
+      "patchSha256": "4a9313fa1ab0ed1f0cfb76b71dd47ff483bd346a8c53ef07bcf0e7a595f6eb07",
+      "patchBytes": 42696
+    },
+    {
+      "from": "3.66",
+      "baseSha256": "212d902cd88357c58cf9f78b695e0b5e390f7043de39f033c69d63e113922c67",
+      "resultSha256": "2784506ee0801348efbad63be5b7c0293ff4e6636c8a8d80b2210f5123b532df",
+      "resultBytes": 153022432,
+      "patchUrl": "https://insura-story.top/patches/3.66-to-3.67.patch.gz",
+      "patchSha256": "3dc0a6177bcd2bf783298d4e12043d3d549e8cda5fd76a555d835732cde9503b",
+      "patchBytes": 38620
     }
   ],
   "appIcon": "salin"
